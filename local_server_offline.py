@@ -246,6 +246,25 @@ class OfflineHTTPRequestHandler(BaseHTTPRequestHandler):
             # Read file
             with open(file_path, 'rb') as f:
                 content = f.read()
+
+            # If serving HTML, inject local font override stylesheet link so the
+            # browser loads local copies instead of hitting remote S3 URLs.
+            # This is safer than editing every compiled HTML file and guarantees
+            # offline-font resolution without relying on service workers.
+            if content_type.startswith('text/html'):
+                try:
+                    text = content.decode('utf-8')
+                    inject_tag = '<link rel="stylesheet" href="/local-font-overrides.css">'
+                    if inject_tag not in text:
+                        # Insert before </head> if present, otherwise prepend to body
+                        if '</head>' in text:
+                            text = text.replace('</head>', inject_tag + '\n</head>')
+                        else:
+                            text = inject_tag + '\n' + text
+                        content = text.encode('utf-8')
+                except Exception:
+                    # If decoding fails, fall back to original bytes
+                    pass
             
             # Send response
             self.send_response(200)

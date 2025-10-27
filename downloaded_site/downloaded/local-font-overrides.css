@@ -1,0 +1,22 @@
+/* Local font overrides to prefer locally-downloaded copies */
+@font-face {
+  font-family: 'IBMPlexMono';
+  src: url('/_external/loginsignup-widget-assets.s3.amazonaws.com/fonts/IBMPlexMono.woff') format('woff');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Hexaframe';
+  src: url('/_external/loginsignup-widget-assets.s3.amazonaws.com/fonts/Hexaframe.woff') format('woff');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'ABCWhyteInktrapVariable';
+  src: url('/_external/loginsignup-widget-assets.s3.amazonaws.com/fonts/ABCWhyteInktrapVariable.woff') format('woff');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}

@@ -1,0 +1,51 @@
+{
+  "item": {
+    "name": "Neck",
+    "values": [
+      {
+        "name": "KPR Pendant",
+        "count": 800
+      },
+      {
+        "name": "Talon Pendant",
+        "count": 723
+      },
+      {
+        "name": "Headphones",
+        "count": 458
+      },
+      {
+        "name": "Tris Necklace",
+        "count": 274
+      },
+      {
+        "name": "Chain",
+        "count": 266
+      },
+      {
+        "name": "Shaman's Necklace",
+        "count": 266
+      },
+      {
+        "name": "KPR Choker",
+        "count": 217
+      },
+      {
+        "name": "Studded Collar",
+        "count": 170
+      },
+      {
+        "name": "Braided Chain",
+        "count": 163
+      },
+      {
+        "name": "Coin",
+        "count": 156
+      },
+      {
+        "name": "Medallion",
+        "count": 153
+      }
+    ]
+  }
+}

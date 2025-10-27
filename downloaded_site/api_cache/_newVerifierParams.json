@@ -1,0 +1,24 @@
+{
+  "item": {
+    "components": [
+      {
+        "internalType": "bytes32",
+        "name": "recursionNodeLevelVkHash",
+        "type": "bytes32"
+      },
+      {
+        "internalType": "bytes32",
+        "name": "recursionLeafLevelVkHash",
+        "type": "bytes32"
+      },
+      {
+        "internalType": "bytes32",
+        "name": "recursionCircuitsSetVksHash",
+        "type": "bytes32"
+      }
+    ],
+    "internalType": "struct VerifierParams",
+    "name": "_newVerifierParams",
+    "type": "tuple"
+  }
+}

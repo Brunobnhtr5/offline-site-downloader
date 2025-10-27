@@ -1,0 +1,8 @@
+{
+  "item": {
+    "indexed": false,
+    "internalType": "enum IPlatformFee.PlatformFeeType",
+    "name": "feeType",
+    "type": "uint8"
+  }
+}

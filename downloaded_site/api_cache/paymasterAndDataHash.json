@@ -1,0 +1,6 @@
+{
+  "item": {
+    "type": "bytes32",
+    "name": "paymasterAndDataHash"
+  }
+}

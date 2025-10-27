@@ -1,0 +1,7 @@
+{
+  "item": {
+    "name": "base58flickr",
+    "prefix": "Z",
+    "alphabet": "123456789abcdefghijkmnopqrstuvwxyzABCDEFGHJKLMNPQRSTUVWXYZ"
+  }
+}

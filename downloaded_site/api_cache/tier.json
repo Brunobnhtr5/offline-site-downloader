@@ -1,0 +1,8 @@
+{
+  "item": {
+    "indexed": true,
+    "internalType": "string",
+    "name": "tier",
+    "type": "string"
+  }
+}

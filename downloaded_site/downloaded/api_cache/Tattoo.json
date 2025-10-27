@@ -1,0 +1,35 @@
+{
+  "item": {
+    "name": "Tattoo",
+    "values": [
+      {
+        "name": "Trinal",
+        "count": 541
+      },
+      {
+        "name": "Serpent",
+        "count": 474
+      },
+      {
+        "name": "Leyline",
+        "count": 399
+      },
+      {
+        "name": "Sunburst",
+        "count": 210
+      },
+      {
+        "name": "Trinal Luminar",
+        "count": 200
+      },
+      {
+        "name": "Serpent Luminar",
+        "count": 192
+      },
+      {
+        "name": "Sunburst Luminar",
+        "count": 158
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "item": {
+    "inputs": [
+      {
+        "internalType": "address",
+        "name": "_claimer",
+        "type": "address"
+      }
+    ],
+    "name": "getClaimTimestamp",
+    "outputs": [
+      {
+        "internalType": "uint256",
+        "name": "lastClaimedAt",
+        "type": "uint256"
+      },
+      {
+        "internalType": "uint256",
+        "name": "nextValidClaimTimestamp",
+        "type": "uint256"
+      }
+    ],
+    "stateMutability": "view",
+    "type": "function"
+  }
+}

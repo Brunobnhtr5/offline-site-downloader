@@ -1,0 +1,7 @@
+{
+  "item": {
+    "internalType": "uint16",
+    "name": "maxRoyaltyBPS",
+    "type": "uint16"
+  }
+}

@@ -1,0 +1,231 @@
+{
+  "item": {
+    "name": "Outerwear",
+    "values": [
+      {
+        "name": "Jersey",
+        "count": 482
+      },
+      {
+        "name": "Shearling Coat",
+        "count": 400
+      },
+      {
+        "name": "Fur Coat",
+        "count": 299
+      },
+      {
+        "name": "Translucent Coat",
+        "count": 297
+      },
+      {
+        "name": "Denim Jacket",
+        "count": 292
+      },
+      {
+        "name": "Shockpak Armour",
+        "count": 290
+      },
+      {
+        "name": "Servo Pauldrons",
+        "count": 264
+      },
+      {
+        "name": "Neph Hoodie",
+        "count": 246
+      },
+      {
+        "name": "Rider Jacket",
+        "count": 218
+      },
+      {
+        "name": "Interzone Windbreaker",
+        "count": 206
+      },
+      {
+        "name": "Pamp Jacket",
+        "count": 203
+      },
+      {
+        "name": "Threadborn Coat",
+        "count": 202
+      },
+      {
+        "name": "Hoodie",
+        "count": 201
+      },
+      {
+        "name": "Underboss Jacket",
+        "count": 197
+      },
+      {
+        "name": "Mechanic's Jacket",
+        "count": 192
+      },
+      {
+        "name": "Off Shoulder Sweater",
+        "count": 186
+      },
+      {
+        "name": "Occult Jacket",
+        "count": 185
+      },
+      {
+        "name": "Hunter Blazer",
+        "count": 151
+      },
+      {
+        "name": "Nanofiber Carapace",
+        "count": 150
+      },
+      {
+        "name": "Dress Coat",
+        "count": 149
+      },
+      {
+        "name": "Striped Jacket",
+        "count": 135
+      },
+      {
+        "name": "Exo Jacket",
+        "count": 130
+      },
+      {
+        "name": "Robotic Pauldrons",
+        "count": 122
+      },
+      {
+        "name": "Stoneclad Hoodie",
+        "count": 122
+      },
+      {
+        "name": "Cybernetic Brace",
+        "count": 120
+      },
+      {
+        "name": "Down Vest",
+        "count": 119
+      },
+      {
+        "name": "Shockpak Hoodie",
+        "count": 105
+      },
+      {
+        "name": "Ornate Holster",
+        "count": 103
+      },
+      {
+        "name": "Photonic Hood M2",
+        "count": 102
+      },
+      {
+        "name": "Neuron Parka",
+        "count": 99
+      },
+      {
+        "name": "Neph Robe",
+        "count": 93
+      },
+      {
+        "name": "Stellar Inkware Parka",
+        "count": 91
+      },
+      {
+        "name": "Nomad Armour",
+        "count": 84
+      },
+      {
+        "name": "Solara Raiment",
+        "count": 81
+      },
+      {
+        "name": "Infused Exosuit M1",
+        "count": 65
+      },
+      {
+        "name": "Infused Exosuit M2",
+        "count": 62
+      },
+      {
+        "name": "Infused Exosuit M3",
+        "count": 60
+      },
+      {
+        "name": "Photonic Hood M3",
+        "count": 58
+      },
+      {
+        "name": "Cybernetic Pauldrons",
+        "count": 52
+      },
+      {
+        "name": "Photonic Hood M1",
+        "count": 51
+      },
+      {
+        "name": "24K Inkware Parka",
+        "count": 50
+      },
+      {
+        "name": "Daemonic Mantle",
+        "count": 48
+      },
+      {
+        "name": "Duality Armour",
+        "count": 47
+      },
+      {
+        "name": "Astral Inkware Parka",
+        "count": 43
+      },
+      {
+        "name": "Plasma Battlegear",
+        "count": 43
+      },
+      {
+        "name": "Singularity Armour",
+        "count": 42
+      },
+      {
+        "name": "Adjudication",
+        "count": 35
+      },
+      {
+        "name": "Arbitration",
+        "count": 35
+      },
+      {
+        "name": "Inkware Ribbon",
+        "count": 33
+      },
+      {
+        "name": "Thaumaturgy",
+        "count": 32
+      },
+      {
+        "name": "Nano Windbreaker",
+        "count": 23
+      },
+      {
+        "name": "24K Cybernetic Pauldrons",
+        "count": 20
+      },
+      {
+        "name": "24K Cybernetic Brace",
+        "count": 20
+      },
+      {
+        "name": "24k Insignia Sweater",
+        "count": 14
+      },
+      {
+        "name": "Tera Jacket",
+        "count": 13
+      },
+      {
+        "name": "Tempest",
+        "count": 12
+      }
+    ]
+  }
+}

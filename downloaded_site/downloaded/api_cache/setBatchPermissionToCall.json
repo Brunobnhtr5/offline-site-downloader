@@ -1,0 +1,30 @@
+{
+  "item": {
+    "inputs": [
+      {
+        "internalType": "address[]",
+        "name": "_callers",
+        "type": "address[]"
+      },
+      {
+        "internalType": "address[]",
+        "name": "_targets",
+        "type": "address[]"
+      },
+      {
+        "internalType": "bytes4[]",
+        "name": "_functionSigs",
+        "type": "bytes4[]"
+      },
+      {
+        "internalType": "bool[]",
+        "name": "_enables",
+        "type": "bool[]"
+      }
+    ],
+    "name": "setBatchPermissionToCall",
+    "outputs": [],
+    "stateMutability": "nonpayable",
+    "type": "function"
+  }
+}

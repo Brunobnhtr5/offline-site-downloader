@@ -1,0 +1,7 @@
+{
+  "item": {
+    "internalType": "enum IMarketplace.ListingType",
+    "name": "listingType",
+    "type": "uint8"
+  }
+}

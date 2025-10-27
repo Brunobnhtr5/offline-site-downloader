@@ -1,0 +1,34 @@
+{
+  "item": {
+    "type": "tuple[]",
+    "name": "signers",
+    "components": [
+      {
+        "type": "address",
+        "name": "signer",
+        "internalType": "address"
+      },
+      {
+        "type": "address[]",
+        "name": "approvedTargets",
+        "internalType": "address[]"
+      },
+      {
+        "type": "uint256",
+        "name": "nativeTokenLimitPerTransaction",
+        "internalType": "uint256"
+      },
+      {
+        "type": "uint128",
+        "name": "startTimestamp",
+        "internalType": "uint128"
+      },
+      {
+        "type": "uint128",
+        "name": "endTimestamp",
+        "internalType": "uint128"
+      }
+    ],
+    "internalType": "struct IAccountPermissions.SignerPermissions[]"
+  }
+}

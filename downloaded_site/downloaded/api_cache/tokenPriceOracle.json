@@ -1,0 +1,7 @@
+{
+  "item": {
+    "internalType": "contract IOracle",
+    "name": "tokenPriceOracle",
+    "type": "address"
+  }
+}

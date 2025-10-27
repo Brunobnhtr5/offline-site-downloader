@@ -1,0 +1,7 @@
+{
+  "item": {
+    "id": "$option.attrs.id",
+    "value": "$option.value",
+    "checked": "$fns.isChecked($option.value)"
+  }
+}

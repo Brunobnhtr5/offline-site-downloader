@@ -1,0 +1,20 @@
+{
+  "item": {
+    "inputs": [
+      {
+        "internalType": "contract IMetadataRenderer",
+        "name": "newRenderer",
+        "type": "address"
+      },
+      {
+        "internalType": "bytes",
+        "name": "setupRenderer",
+        "type": "bytes"
+      }
+    ],
+    "name": "setMetadataRenderer",
+    "outputs": [],
+    "stateMutability": "nonpayable",
+    "type": "function"
+  }
+}

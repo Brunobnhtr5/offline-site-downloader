@@ -1,0 +1,7 @@
+{
+  "item": {
+    "internalType": "bool",
+    "name": "_depositLimitation",
+    "type": "bool"
+  }
+}

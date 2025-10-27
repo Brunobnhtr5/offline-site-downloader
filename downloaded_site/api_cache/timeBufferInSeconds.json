@@ -1,0 +1,7 @@
+{
+  "item": {
+    "internalType": "uint64",
+    "name": "timeBufferInSeconds",
+    "type": "uint64"
+  }
+}

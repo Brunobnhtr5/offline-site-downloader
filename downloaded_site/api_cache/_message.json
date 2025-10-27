@@ -1,0 +1,24 @@
+{
+  "item": {
+    "components": [
+      {
+        "internalType": "uint16",
+        "name": "txNumberInBlock",
+        "type": "uint16"
+      },
+      {
+        "internalType": "address",
+        "name": "sender",
+        "type": "address"
+      },
+      {
+        "internalType": "bytes",
+        "name": "data",
+        "type": "bytes"
+      }
+    ],
+    "internalType": "struct L2Message",
+    "name": "_message",
+    "type": "tuple"
+  }
+}

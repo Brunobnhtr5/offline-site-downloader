@@ -1,0 +1,20 @@
+{
+  "item": {
+    "inputs": [
+      {
+        "internalType": "address",
+        "name": "_platformFeeRecipient",
+        "type": "address"
+      },
+      {
+        "internalType": "uint256",
+        "name": "_flatFee",
+        "type": "uint256"
+      }
+    ],
+    "name": "setFlatPlatformFeeInfo",
+    "outputs": [],
+    "stateMutability": "nonpayable",
+    "type": "function"
+  }
+}

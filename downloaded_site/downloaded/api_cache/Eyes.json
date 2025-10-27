@@ -1,0 +1,147 @@
+{
+  "item": {
+    "name": "Eyes",
+    "values": [
+      {
+        "name": "Flirty",
+        "count": 799
+      },
+      {
+        "name": "Smooth",
+        "count": 544
+      },
+      {
+        "name": "Stare",
+        "count": 493
+      },
+      {
+        "name": "Cunning",
+        "count": 341
+      },
+      {
+        "name": "Curious",
+        "count": 337
+      },
+      {
+        "name": "Suspicious",
+        "count": 330
+      },
+      {
+        "name": "Handsome",
+        "count": 324
+      },
+      {
+        "name": "Almond",
+        "count": 319
+      },
+      {
+        "name": "Sleepy",
+        "count": 313
+      },
+      {
+        "name": "Damning",
+        "count": 310
+      },
+      {
+        "name": "Alert",
+        "count": 308
+      },
+      {
+        "name": "Striking",
+        "count": 290
+      },
+      {
+        "name": "Direct",
+        "count": 283
+      },
+      {
+        "name": "Feline",
+        "count": 281
+      },
+      {
+        "name": "Tired",
+        "count": 280
+      },
+      {
+        "name": "Intense",
+        "count": 273
+      },
+      {
+        "name": "Thoughtful",
+        "count": 268
+      },
+      {
+        "name": "Wink",
+        "count": 267
+      },
+      {
+        "name": "Considering",
+        "count": 256
+      },
+      {
+        "name": "Focused",
+        "count": 255
+      },
+      {
+        "name": "Regarding",
+        "count": 254
+      },
+      {
+        "name": "Attentive",
+        "count": 252
+      },
+      {
+        "name": "Hopeful",
+        "count": 251
+      },
+      {
+        "name": "Ablaze",
+        "count": 248
+      },
+      {
+        "name": "Doe",
+        "count": 242
+      },
+      {
+        "name": "Knowing",
+        "count": 241
+      },
+      {
+        "name": "Concerned",
+        "count": 238
+      },
+      {
+        "name": "Calm",
+        "count": 237
+      },
+      {
+        "name": "Mischievous",
+        "count": 237
+      },
+      {
+        "name": "Closed",
+        "count": 230
+      },
+      {
+        "name": "Unfocused",
+        "count": 198
+      },
+      {
+        "name": "Mutation",
+        "count": 146
+      },
+      {
+        "name": "Evolution",
+        "count": 143
+      },
+      {
+        "name": "Daemon",
+        "count": 112
+      },
+      {
+        "name": "Daeva",
+        "count": 100
+      }
+    ]
+  }
+}

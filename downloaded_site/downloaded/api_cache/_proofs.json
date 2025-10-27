@@ -1,0 +1,7 @@
+{
+  "item": {
+    "internalType": "bytes32[]",
+    "name": "_proofs",
+    "type": "bytes32[]"
+  }
+}

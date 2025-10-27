@@ -1,0 +1,7 @@
+{
+  "item": {
+    "internalType": "bytes32",
+    "name": "priorityOperationsHash",
+    "type": "bytes32"
+  }
+}

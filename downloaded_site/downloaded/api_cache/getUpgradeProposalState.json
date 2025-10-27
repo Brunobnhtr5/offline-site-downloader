@@ -1,0 +1,15 @@
+{
+  "item": {
+    "inputs": [],
+    "name": "getUpgradeProposalState",
+    "outputs": [
+      {
+        "internalType": "enum UpgradeState",
+        "name": "",
+        "type": "uint8"
+      }
+    ],
+    "stateMutability": "view",
+    "type": "function"
+  }
+}

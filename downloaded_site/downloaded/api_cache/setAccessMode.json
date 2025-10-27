@@ -1,0 +1,20 @@
+{
+  "item": {
+    "inputs": [
+      {
+        "internalType": "address",
+        "name": "_target",
+        "type": "address"
+      },
+      {
+        "internalType": "enum IAllowList.AccessMode",
+        "name": "_accessMode",
+        "type": "uint8"
+      }
+    ],
+    "name": "setAccessMode",
+    "outputs": [],
+    "stateMutability": "nonpayable",
+    "type": "function"
+  }
+}

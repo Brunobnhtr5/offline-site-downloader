@@ -1,0 +1,21 @@
+{
+  "item": {
+    "anonymous": false,
+    "inputs": [
+      {
+        "indexed": true,
+        "internalType": "uint256",
+        "name": "listingId",
+        "type": "uint256"
+      },
+      {
+        "indexed": true,
+        "internalType": "address",
+        "name": "listingCreator",
+        "type": "address"
+      }
+    ],
+    "name": "ListingRemoved",
+    "type": "event"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "item": {
+    "components": [
+      {
+        "internalType": "string",
+        "name": "name",
+        "type": "string"
+      },
+      {
+        "internalType": "string",
+        "name": "metadataURI",
+        "type": "string"
+      },
+      {
+        "internalType": "address",
+        "name": "implementation",
+        "type": "address"
+      }
+    ],
+    "indexed": false,
+    "internalType": "struct IExtension.ExtensionMetadata",
+    "name": "extMetadata",
+    "type": "tuple"
+  }
+}

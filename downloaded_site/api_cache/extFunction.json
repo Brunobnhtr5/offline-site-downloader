@@ -1,0 +1,20 @@
+{
+  "item": {
+    "components": [
+      {
+        "internalType": "bytes4",
+        "name": "functionSelector",
+        "type": "bytes4"
+      },
+      {
+        "internalType": "string",
+        "name": "functionSignature",
+        "type": "string"
+      }
+    ],
+    "indexed": false,
+    "internalType": "struct IExtension.ExtensionFunction",
+    "name": "extFunction",
+    "type": "tuple"
+  }
+}

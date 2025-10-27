@@ -1,0 +1,7 @@
+{
+  "item": {
+    "internalType": "enum IContractDeployer.AccountNonceOrdering",
+    "name": "nonceOrdering",
+    "type": "uint8"
+  }
+}

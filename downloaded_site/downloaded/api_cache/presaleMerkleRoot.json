@@ -1,0 +1,7 @@
+{
+  "item": {
+    "internalType": "bytes32",
+    "name": "presaleMerkleRoot",
+    "type": "bytes32"
+  }
+}

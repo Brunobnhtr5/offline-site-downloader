@@ -1,0 +1,7 @@
+{
+  "item": {
+    "internalType": "contract IEntryPoint",
+    "name": "anEntryPoint",
+    "type": "address"
+  }
+}

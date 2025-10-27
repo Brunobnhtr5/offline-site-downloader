@@ -1,0 +1,40 @@
+{
+  "item": {
+    "inputs": [
+      {
+        "internalType": "address",
+        "name": "_publisher",
+        "type": "address"
+      },
+      {
+        "internalType": "string",
+        "name": "_contractId",
+        "type": "string"
+      },
+      {
+        "internalType": "string",
+        "name": "_publishMetadataUri",
+        "type": "string"
+      },
+      {
+        "internalType": "string",
+        "name": "_compilerMetadataUri",
+        "type": "string"
+      },
+      {
+        "internalType": "bytes32",
+        "name": "_bytecodeHash",
+        "type": "bytes32"
+      },
+      {
+        "internalType": "address",
+        "name": "_implementation",
+        "type": "address"
+      }
+    ],
+    "name": "publishContract",
+    "outputs": [],
+    "stateMutability": "nonpayable",
+    "type": "function"
+  }
+}

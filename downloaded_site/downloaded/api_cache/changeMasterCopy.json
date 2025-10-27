@@ -1,0 +1,17 @@
+{
+  "item": {
+    "constant": false,
+    "inputs": [
+      {
+        "internalType": "address",
+        "name": "_masterCopy",
+        "type": "address"
+      }
+    ],
+    "name": "changeMasterCopy",
+    "outputs": [],
+    "payable": false,
+    "stateMutability": "nonpayable",
+    "type": "function"
+  }
+}

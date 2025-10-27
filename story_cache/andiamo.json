@@ -1,0 +1,20 @@
+{
+  "story": {
+    "id": 215925,
+    "name": "Andiamo",
+    "slug": "andiamo",
+    "content": {
+      "component": "page",
+      "title": "Andiamo",
+      "body": "Conteúdo da página andiamo extraído de index.html",
+      "source_file": "about\\index.html"
+    },
+    "created_at": "2023-01-01T00:00:00.000Z",
+    "published_at": "2023-01-01T00:00:00.000Z",
+    "full_slug": "andiamo",
+    "is_startpage": false
+  },
+  "cv": 1234567890,
+  "rels": [],
+  "links": []
+}

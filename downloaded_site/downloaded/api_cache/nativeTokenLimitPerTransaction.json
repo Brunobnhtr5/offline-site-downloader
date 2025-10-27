@@ -1,0 +1,7 @@
+{
+  "item": {
+    "type": "uint256",
+    "name": "nativeTokenLimitPerTransaction",
+    "internalType": "uint256"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "item": {
+    "internalType": "address",
+    "name": "_governor",
+    "type": "address"
+  }
+}

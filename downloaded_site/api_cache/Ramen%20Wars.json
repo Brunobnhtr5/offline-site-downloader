@@ -1,0 +1,8 @@
+{
+  "item": {
+    "titleId": "ramenwars",
+    "name": "Ramen Wars",
+    "playFabTitleId": "C133A",
+    "loginCallbackUrl": "https://kpr-boon.web.app/login"
+  }
+}

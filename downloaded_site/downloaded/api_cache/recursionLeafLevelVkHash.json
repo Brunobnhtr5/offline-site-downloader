@@ -1,0 +1,7 @@
+{
+  "item": {
+    "internalType": "bytes32",
+    "name": "recursionLeafLevelVkHash",
+    "type": "bytes32"
+  }
+}

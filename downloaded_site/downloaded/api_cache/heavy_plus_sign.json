@@ -1,0 +1,7 @@
+{
+  "item": {
+    "name": "heavy_plus_sign",
+    "emoji": "➕",
+    "fallbackImage": "https://cdn.jsdelivr.net/npm/emoji-datasource-apple/img/apple/64/2795.png"
+  }
+}

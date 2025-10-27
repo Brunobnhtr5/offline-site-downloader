@@ -1,0 +1,20 @@
+{
+  "story": {
+    "id": 628307,
+    "name": "These Are The Drones You",
+    "slug": "these-are-the-drones-you",
+    "content": {
+      "component": "page",
+      "title": "These Are The Drones You",
+      "body": "Conteúdo da página these-are-the-drones-you extraído de index.html",
+      "source_file": "journal\\the-path-to-haven\\index.html"
+    },
+    "created_at": "2023-01-01T00:00:00.000Z",
+    "published_at": "2023-01-01T00:00:00.000Z",
+    "full_slug": "these-are-the-drones-you",
+    "is_startpage": false
+  },
+  "cv": 1234567890,
+  "rels": [],
+  "links": []
+}

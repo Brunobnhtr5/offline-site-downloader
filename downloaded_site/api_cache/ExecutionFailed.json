@@ -1,0 +1,14 @@
+{
+  "item": {
+    "anonymous": false,
+    "inputs": [
+      {
+        "indexed": false,
+        "name": "txHash",
+        "type": "bytes32"
+      }
+    ],
+    "name": "ExecutionFailed",
+    "type": "event"
+  }
+}

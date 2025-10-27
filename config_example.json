@@ -1,0 +1,56 @@
+{
+  "url": "https://example.com",
+  "out_dir": "offline_site",
+  
+  "download_settings": {
+  "deep_download": true,
+  "anti_detection": true,
+  "max_depth": 15,
+  "timeout": 60,
+  "workers": 8,
+  "random_delays": true,
+    "capture_iframes": true,
+    "capture_service_workers": true,
+    "skip_media": false,
+    "skip_fonts": false
+  },
+  
+  "offline_processing": {
+    "full_offline": true,
+    "remove_tracking": true,
+    "download_fonts": true,
+    "download_cdn_libs": true,
+    "remove_comments": false,
+    "remove_dead_links": true,
+    "verify_patch": true,
+    "deep_scan": true
+  },
+  
+  "data_extraction": {
+    "extract_data": true,
+    "payload_var": "window.__NUXT__",
+    "story_key": "full_slug",
+    "cache_dir": "api_cache",
+    "fallback_playwright": true,
+    "deep_extraction": true,
+    "extract_all": false,
+    "output_format": "json"
+  },
+  
+  "server_settings": {
+    "start_server": true,
+    "server_port": 8000,
+    "server_host": "0.0.0.0",
+    "spa_mode": true,
+    "enable_cors": false,
+    "log_requests": true
+  },
+  
+  "general_settings": {
+    "resume": false,
+    "clean": false,
+    "report": true,
+    "checkpoint_file": null,
+    "log_file": null
+  }
+}

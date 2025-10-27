@@ -1,0 +1,15 @@
+{
+  "item": {
+    "inputs": [],
+    "name": "appURI",
+    "outputs": [
+      {
+        "internalType": "string",
+        "name": "",
+        "type": "string"
+      }
+    ],
+    "stateMutability": "view",
+    "type": "function"
+  }
+}

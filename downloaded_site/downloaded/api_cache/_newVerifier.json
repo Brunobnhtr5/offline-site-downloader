@@ -1,0 +1,7 @@
+{
+  "item": {
+    "internalType": "contract Verifier",
+    "name": "_newVerifier",
+    "type": "address"
+  }
+}

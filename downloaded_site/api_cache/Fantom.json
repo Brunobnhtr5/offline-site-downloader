@@ -1,0 +1,12 @@
+{
+  "item": {
+    "name": "Fantom",
+    "symbol": "FTM",
+    "decimals": 18,
+    "wrapped": {
+      "address": "0xf1277d1Ed8AD466beddF92ef448A132661956621",
+      "name": "Wrapped Fantom",
+      "symbol": "WFTM"
+    }
+  }
+}

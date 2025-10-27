@@ -1,0 +1,14 @@
+{
+  "item": {
+    "title": "Sign in",
+    "enterCodeSendTo": "Enter the verification code sent to",
+    "newDeviceDetected": "New device detected",
+    "enterRecoveryCode": "Enter the recovery code emailed to you when you first signed up",
+    "invalidCode": "Invalid verification code",
+    "invalidCodeOrRecoveryCode": "Invalid verification code or Recovery code",
+    "verify": "Verify",
+    "failedToSendCode": "Failed to send verification code",
+    "sendingCode": "Sending verification code",
+    "resendCode": "Resend verification code"
+  }
+}

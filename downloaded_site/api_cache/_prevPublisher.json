@@ -1,0 +1,7 @@
+{
+  "item": {
+    "internalType": "contract IContractPublisher",
+    "name": "_prevPublisher",
+    "type": "address"
+  }
+}

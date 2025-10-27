@@ -1,0 +1,21 @@
+{
+  "item": {
+    "inputs": [
+      {
+        "internalType": "address",
+        "name": "_pluginAddress",
+        "type": "address"
+      }
+    ],
+    "name": "getAllFunctionsOfPlugin",
+    "outputs": [
+      {
+        "internalType": "bytes4[]",
+        "name": "registered",
+        "type": "bytes4[]"
+      }
+    ],
+    "stateMutability": "view",
+    "type": "function"
+  }
+}

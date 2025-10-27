@@ -1,0 +1,7 @@
+{
+  "item": {
+    "internalType": "bytes[]",
+    "name": "_factoryDeps",
+    "type": "bytes[]"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "item": {
+    "constant": true,
+    "inputs": [],
+    "name": "SAFE_MSG_TYPEHASH",
+    "outputs": [
+      {
+        "name": "",
+        "type": "bytes32"
+      }
+    ],
+    "payable": false,
+    "stateMutability": "view",
+    "type": "function"
+  }
+}

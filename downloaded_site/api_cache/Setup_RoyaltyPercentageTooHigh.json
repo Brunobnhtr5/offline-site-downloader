@@ -1,0 +1,13 @@
+{
+  "item": {
+    "inputs": [
+      {
+        "internalType": "uint16",
+        "name": "maxRoyaltyBPS",
+        "type": "uint16"
+      }
+    ],
+    "name": "Setup_RoyaltyPercentageTooHigh",
+    "type": "error"
+  }
+}

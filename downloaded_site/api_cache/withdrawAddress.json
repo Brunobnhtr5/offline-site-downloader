@@ -1,0 +1,7 @@
+{
+  "item": {
+    "type": "address",
+    "name": "withdrawAddress",
+    "internalType": "address payable"
+  }
+}

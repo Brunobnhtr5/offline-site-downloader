@@ -1,0 +1,15 @@
+{
+  "item": {
+    "anonymous": false,
+    "inputs": [
+      {
+        "indexed": false,
+        "internalType": "bool",
+        "name": "isPorterAvailable",
+        "type": "bool"
+      }
+    ],
+    "name": "IsPorterAvailableStatusUpdate",
+    "type": "event"
+  }
+}

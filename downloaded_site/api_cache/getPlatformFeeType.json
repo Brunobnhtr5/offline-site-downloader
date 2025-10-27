@@ -1,0 +1,15 @@
+{
+  "item": {
+    "inputs": [],
+    "name": "getPlatformFeeType",
+    "outputs": [
+      {
+        "internalType": "enum IPlatformFee.PlatformFeeType",
+        "name": "",
+        "type": "uint8"
+      }
+    ],
+    "stateMutability": "view",
+    "type": "function"
+  }
+}

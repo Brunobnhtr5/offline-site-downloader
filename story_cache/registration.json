@@ -1,0 +1,20 @@
+{
+  "story": {
+    "id": 289645,
+    "name": "Registration",
+    "slug": "registration",
+    "content": {
+      "component": "page",
+      "title": "Registration",
+      "body": "Conteúdo da página registration extraído de index.html",
+      "source_file": "registration\\index.html"
+    },
+    "created_at": "2023-01-01T00:00:00.000Z",
+    "published_at": "2023-01-01T00:00:00.000Z",
+    "full_slug": "registration",
+    "is_startpage": false
+  },
+  "cv": 1234567890,
+  "rels": [],
+  "links": []
+}

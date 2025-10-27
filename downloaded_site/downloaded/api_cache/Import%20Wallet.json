@@ -1,0 +1,10 @@
+{
+  "item": {
+    "title": "Import Wallet",
+    "description1": "The application can authorize any transactions on behalf of the wallet without any approvals",
+    "description2": "We recommend only connecting to trusted applications",
+    "import": "Import",
+    "uploadJSON": "Please upload a JSON file",
+    "uploadedSuccessfully": "Uploaded successfully"
+  }
+}

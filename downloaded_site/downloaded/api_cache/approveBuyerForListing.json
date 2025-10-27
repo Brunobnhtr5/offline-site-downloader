@@ -1,0 +1,25 @@
+{
+  "item": {
+    "inputs": [
+      {
+        "internalType": "uint256",
+        "name": "_listingId",
+        "type": "uint256"
+      },
+      {
+        "internalType": "address",
+        "name": "_buyer",
+        "type": "address"
+      },
+      {
+        "internalType": "bool",
+        "name": "_toApprove",
+        "type": "bool"
+      }
+    ],
+    "name": "approveBuyerForListing",
+    "outputs": [],
+    "stateMutability": "nonpayable",
+    "type": "function"
+  }
+}

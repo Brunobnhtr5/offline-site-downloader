@@ -1,0 +1,12 @@
+{
+  "item": {
+    "name": "Ether",
+    "symbol": "ETH",
+    "decimals": 18,
+    "wrapped": {
+      "address": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+      "name": "Wrapped Ether",
+      "symbol": "WETH"
+    }
+  }
+}

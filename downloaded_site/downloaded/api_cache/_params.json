@@ -1,0 +1,54 @@
+{
+  "item": {
+    "components": [
+      {
+        "internalType": "address",
+        "name": "assetContract",
+        "type": "address"
+      },
+      {
+        "internalType": "uint256",
+        "name": "tokenId",
+        "type": "uint256"
+      },
+      {
+        "internalType": "uint256",
+        "name": "startTime",
+        "type": "uint256"
+      },
+      {
+        "internalType": "uint256",
+        "name": "secondsUntilEndTime",
+        "type": "uint256"
+      },
+      {
+        "internalType": "uint256",
+        "name": "quantityToList",
+        "type": "uint256"
+      },
+      {
+        "internalType": "address",
+        "name": "currencyToAccept",
+        "type": "address"
+      },
+      {
+        "internalType": "uint256",
+        "name": "reservePricePerToken",
+        "type": "uint256"
+      },
+      {
+        "internalType": "uint256",
+        "name": "buyoutPricePerToken",
+        "type": "uint256"
+      },
+      {
+        "internalType": "enum IMarketplace.ListingType",
+        "name": "listingType",
+        "type": "uint8"
+      }
+    ],
+    "internalType": "struct IMarketplace.ListingParameters",
+    "name": "_params",
+    "type": "tuple"
+  }
+}

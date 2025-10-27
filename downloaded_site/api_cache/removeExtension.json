@@ -1,0 +1,15 @@
+{
+  "item": {
+    "inputs": [
+      {
+        "internalType": "string",
+        "name": "_extensionName",
+        "type": "string"
+      }
+    ],
+    "name": "removeExtension",
+    "outputs": [],
+    "stateMutability": "nonpayable",
+    "type": "function"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "item": {
+    "title": "Send Funds",
+    "submitButton": "Send",
+    "token": "Token",
+    "sendTo": "Send to",
+    "amount": "Amount",
+    "successMessage": "Transaction Successful",
+    "invalidAddress": "Invalid Address",
+    "noTokensFound": "No Tokens Found",
+    "searchToken": "Search or Paste token address",
+    "transactionFailed": "Transaction Failed",
+    "transactionRejected": "Transaction Rejected",
+    "insufficientFunds": "Insufficient Funds",
+    "selectTokenTitle": "Select a Token",
+    "sending": "Sending"
+  }
+}

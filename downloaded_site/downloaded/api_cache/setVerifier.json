@@ -1,0 +1,15 @@
+{
+  "item": {
+    "inputs": [
+      {
+        "internalType": "contract Verifier",
+        "name": "_newVerifier",
+        "type": "address"
+      }
+    ],
+    "name": "setVerifier",
+    "outputs": [],
+    "stateMutability": "nonpayable",
+    "type": "function"
+  }
+}

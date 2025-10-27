@@ -1,0 +1,20 @@
+{
+  "story": {
+    "id": 41596,
+    "name": "Community",
+    "slug": "community",
+    "content": {
+      "component": "page",
+      "title": "Community",
+      "body": "Conteúdo da página community extraído de index.html",
+      "source_file": "journal\\the-path-to-haven\\index.html"
+    },
+    "created_at": "2023-01-01T00:00:00.000Z",
+    "published_at": "2023-01-01T00:00:00.000Z",
+    "full_slug": "community",
+    "is_startpage": false
+  },
+  "cv": 1234567890,
+  "rels": [],
+  "links": []
+}

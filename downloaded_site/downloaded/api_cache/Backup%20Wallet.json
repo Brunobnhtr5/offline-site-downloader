@@ -1,0 +1,9 @@
+{
+  "item": {
+    "description1": "This will download a JSON file containing the wallet information onto your device encrypted with the password",
+    "description2": "You can use this JSON file to import the account in MetaMask using the same password",
+    "walletAddress": "Wallet Address",
+    "download": "Download",
+    "title": "Backup Wallet"
+  }
+}

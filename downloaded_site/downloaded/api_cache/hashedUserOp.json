@@ -1,0 +1,48 @@
+{
+  "item": {
+    "components": [
+      {
+        "type": "address",
+        "name": "sender"
+      },
+      {
+        "type": "uint256",
+        "name": "nonce"
+      },
+      {
+        "type": "bytes32",
+        "name": "initCodeHash"
+      },
+      {
+        "type": "bytes32",
+        "name": "callDataHash"
+      },
+      {
+        "type": "uint256",
+        "name": "callGasLimit"
+      },
+      {
+        "type": "uint256",
+        "name": "verificationGasLimit"
+      },
+      {
+        "type": "uint256",
+        "name": "preVerificationGas"
+      },
+      {
+        "type": "uint256",
+        "name": "maxFeePerGas"
+      },
+      {
+        "type": "uint256",
+        "name": "maxPriorityFeePerGas"
+      },
+      {
+        "type": "bytes32",
+        "name": "paymasterAndDataHash"
+      }
+    ],
+    "name": "hashedUserOp",
+    "type": "tuple"
+  }
+}

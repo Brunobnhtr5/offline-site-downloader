@@ -1,0 +1,34 @@
+{
+  "item": {
+    "components": [
+      {
+        "internalType": "bytes32",
+        "name": "bytecodeHash",
+        "type": "bytes32"
+      },
+      {
+        "internalType": "address",
+        "name": "newAddress",
+        "type": "address"
+      },
+      {
+        "internalType": "bool",
+        "name": "callConstructor",
+        "type": "bool"
+      },
+      {
+        "internalType": "uint256",
+        "name": "value",
+        "type": "uint256"
+      },
+      {
+        "internalType": "bytes",
+        "name": "input",
+        "type": "bytes"
+      }
+    ],
+    "internalType": "struct ContractDeployer.ForceDeployment[]",
+    "name": "_deployments",
+    "type": "tuple[]"
+  }
+}

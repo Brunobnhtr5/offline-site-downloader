@@ -1,0 +1,7 @@
+{
+  "item": {
+    "internalType": "address",
+    "name": "gasToken",
+    "type": "address"
+  }
+}

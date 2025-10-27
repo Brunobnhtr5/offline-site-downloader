@@ -1,0 +1,7 @@
+{
+  "item": {
+    "internalType": "uint256",
+    "name": "_pricePerTokenInCurrency",
+    "type": "uint256"
+  }
+}

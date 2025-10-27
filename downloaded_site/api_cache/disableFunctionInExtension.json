@@ -1,0 +1,20 @@
+{
+  "item": {
+    "inputs": [
+      {
+        "internalType": "string",
+        "name": "_extensionName",
+        "type": "string"
+      },
+      {
+        "internalType": "bytes4",
+        "name": "_functionSelector",
+        "type": "bytes4"
+      }
+    ],
+    "name": "disableFunctionInExtension",
+    "outputs": [],
+    "stateMutability": "nonpayable",
+    "type": "function"
+  }
+}

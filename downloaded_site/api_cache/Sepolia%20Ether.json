@@ -1,0 +1,12 @@
+{
+  "item": {
+    "name": "Sepolia Ether",
+    "symbol": "SEP",
+    "decimals": 18,
+    "wrapped": {
+      "address": "0x7b79995e5f793A07Bc00c21412e50Ecae098E7f9",
+      "name": "Wrapped Ether",
+      "symbol": "WETH"
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "story": {
+    "id": 411981,
+    "name": "New Eden Dreams Dev Diary I",
+    "slug": "new-eden-dreams-dev-diary-i",
+    "content": {
+      "component": "page",
+      "title": "New Eden Dreams Dev Diary I",
+      "body": "Conteúdo da página new-eden-dreams-dev-diary-i extraído de index.html",
+      "source_file": "journal\\the-path-to-haven\\index.html"
+    },
+    "created_at": "2023-01-01T00:00:00.000Z",
+    "published_at": "2023-01-01T00:00:00.000Z",
+    "full_slug": "new-eden-dreams-dev-diary-i",
+    "is_startpage": false
+  },
+  "cv": 1234567890,
+  "rels": [],
+  "links": []
+}

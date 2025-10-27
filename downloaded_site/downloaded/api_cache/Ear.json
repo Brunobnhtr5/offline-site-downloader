@@ -1,0 +1,55 @@
+{
+  "item": {
+    "name": "Ear",
+    "values": [
+      {
+        "name": "KPR Crest",
+        "count": 524
+      },
+      {
+        "name": "Loop Earrings",
+        "count": 393
+      },
+      {
+        "name": "Ornate Amplifier M2",
+        "count": 374
+      },
+      {
+        "name": "Ornate Amplifier M1",
+        "count": 369
+      },
+      {
+        "name": "Double Loops",
+        "count": 362
+      },
+      {
+        "name": "Amplifier M3",
+        "count": 286
+      },
+      {
+        "name": "Amplifier M2",
+        "count": 283
+      },
+      {
+        "name": "Amplifier M1",
+        "count": 281
+      },
+      {
+        "name": "Large Loops",
+        "count": 249
+      },
+      {
+        "name": "Braided Earrings",
+        "count": 247
+      },
+      {
+        "name": "Fan Earring",
+        "count": 226
+      },
+      {
+        "name": "Disc",
+        "count": 175
+      }
+    ]
+  }
+}

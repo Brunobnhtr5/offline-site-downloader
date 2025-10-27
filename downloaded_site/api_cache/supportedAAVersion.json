@@ -1,0 +1,7 @@
+{
+  "item": {
+    "internalType": "enum IContractDeployer.AccountAbstractionVersion",
+    "name": "supportedAAVersion",
+    "type": "uint8"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "item": {
+    "inputs": [],
+    "name": "getRoyaltyEngineAddress",
+    "outputs": [
+      {
+        "internalType": "address",
+        "name": "royaltyEngineAddress",
+        "type": "address"
+      }
+    ],
+    "stateMutability": "view",
+    "type": "function"
+  }
+}

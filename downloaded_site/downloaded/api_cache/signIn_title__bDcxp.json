@@ -1,0 +1,18 @@
+{
+  "item": {
+    "gamerBackground": "signIn_gamerBackground__QLg9v",
+    "title": "signIn_title__bDcxp",
+    "forgotPassword": "signIn_forgotPassword__m5Aef",
+    "labelBottom": "signIn_labelBottom__SHMHr",
+    "switchContainer": "signIn_switchContainer__5P5lk",
+    "switch": "signIn_switch__sVAEI",
+    "slider": "signIn_slider__txVKJ",
+    "switchText": "signIn_switchText__K8zur",
+    "loginBox": "signIn_loginBox__ugezW",
+    "orSeparator": "signIn_orSeparator__a5Gg-",
+    "orLine": "signIn_orLine__-HyHP",
+    "orText": "signIn_orText__XA+pn",
+    "spinner": "signIn_spinner__n9gb9",
+    "neonGlow": "signIn_neonGlow__HK+Gz"
+  }
+}

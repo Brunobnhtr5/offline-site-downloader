@@ -1,0 +1,11 @@
+{
+  "item": {
+    "name": "Zerion Wallet",
+    "iconURL": "ipfs://Qmb1LhNtMUkzbgk1V8ZiUSRXjMJGRkS5HH3R71KyRgjdBG/zerion.png",
+    "urls": {
+      "chrome": "https://zerion.io/extension",
+      "android": "https://link.zerion.io/901o6IN0jqb",
+      "ios": "https://link.zerion.io/a11o6IN0jqb"
+    }
+  }
+}

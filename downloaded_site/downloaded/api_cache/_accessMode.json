@@ -1,0 +1,7 @@
+{
+  "item": {
+    "internalType": "enum IAllowList.AccessMode[]",
+    "name": "_accessMode",
+    "type": "uint8[]"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "item": {
+    "internalType": "enum TxStatus",
+    "name": "_status",
+    "type": "uint8"
+  }
+}

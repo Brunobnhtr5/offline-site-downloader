@@ -1,0 +1,7 @@
+{
+  "item": {
+    "internalType": "contract IProxyCreationCallback",
+    "name": "callback",
+    "type": "address"
+  }
+}

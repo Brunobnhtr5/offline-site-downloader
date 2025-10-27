@@ -1,0 +1,7 @@
+{
+  "item": {
+    "internalType": "bytes32",
+    "name": "blockHash",
+    "type": "bytes32"
+  }
+}

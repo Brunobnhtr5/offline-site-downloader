@@ -1,0 +1,19 @@
+{
+  "item": {
+    "name": "Fallback",
+    "namespace": "fallback",
+    "docLinks": {
+      "sdk": "",
+      "contracts": ""
+    },
+    "abis": [
+      [
+        {
+          "stateMutability": "payable",
+          "type": "fallback"
+        }
+      ]
+    ],
+    "features": {}
+  }
+}

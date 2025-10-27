@@ -1,0 +1,7 @@
+{
+  "item": {
+    "internalType": "uint48",
+    "name": "validUntil",
+    "type": "uint48"
+  }
+}

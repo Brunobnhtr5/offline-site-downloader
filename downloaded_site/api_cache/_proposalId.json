@@ -1,0 +1,7 @@
+{
+  "item": {
+    "internalType": "uint40",
+    "name": "_proposalId",
+    "type": "uint40"
+  }
+}

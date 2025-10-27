@@ -1,0 +1,29 @@
+{
+  "item": {
+    "components": [
+      {
+        "internalType": "string",
+        "name": "name",
+        "type": "string"
+      },
+      {
+        "internalType": "string",
+        "name": "description",
+        "type": "string"
+      },
+      {
+        "internalType": "string",
+        "name": "imageURI",
+        "type": "string"
+      },
+      {
+        "internalType": "string",
+        "name": "animationURI",
+        "type": "string"
+      }
+    ],
+    "internalType": "struct ISharedMetadata.SharedMetadataInfo",
+    "name": "_metadata",
+    "type": "tuple"
+  }
+}

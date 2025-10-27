@@ -1,0 +1,7 @@
+{
+  "item": {
+    "internalType": "contract SafeProxy",
+    "name": "proxy",
+    "type": "address"
+  }
+}

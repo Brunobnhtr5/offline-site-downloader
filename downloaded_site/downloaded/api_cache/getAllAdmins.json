@@ -1,0 +1,15 @@
+{
+  "item": {
+    "type": "function",
+    "name": "getAllAdmins",
+    "inputs": [],
+    "outputs": [
+      {
+        "type": "address[]",
+        "name": "",
+        "internalType": "address[]"
+      }
+    ],
+    "stateMutability": "view"
+  }
+}

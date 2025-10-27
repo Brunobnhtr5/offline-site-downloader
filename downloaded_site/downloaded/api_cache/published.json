@@ -1,0 +1,34 @@
+{
+  "item": {
+    "components": [
+      {
+        "internalType": "string",
+        "name": "contractId",
+        "type": "string"
+      },
+      {
+        "internalType": "uint256",
+        "name": "publishTimestamp",
+        "type": "uint256"
+      },
+      {
+        "internalType": "string",
+        "name": "publishMetadataUri",
+        "type": "string"
+      },
+      {
+        "internalType": "bytes32",
+        "name": "bytecodeHash",
+        "type": "bytes32"
+      },
+      {
+        "internalType": "address",
+        "name": "implementation",
+        "type": "address"
+      }
+    ],
+    "internalType": "struct IContractPublisher.CustomContractInstance",
+    "name": "published",
+    "type": "tuple"
+  }
+}

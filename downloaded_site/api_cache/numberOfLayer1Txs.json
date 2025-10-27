@@ -1,0 +1,7 @@
+{
+  "item": {
+    "internalType": "uint256",
+    "name": "numberOfLayer1Txs",
+    "type": "uint256"
+  }
+}

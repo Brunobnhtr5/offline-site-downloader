@@ -1,0 +1,26 @@
+{
+  "item": {
+    "inputs": [
+      {
+        "internalType": "uint256",
+        "name": "value",
+        "type": "uint256"
+      },
+      {
+        "internalType": "bytes",
+        "name": "deploymentData",
+        "type": "bytes"
+      }
+    ],
+    "name": "performCreate",
+    "outputs": [
+      {
+        "internalType": "address",
+        "name": "newContract",
+        "type": "address"
+      }
+    ],
+    "stateMutability": "nonpayable",
+    "type": "function"
+  }
+}

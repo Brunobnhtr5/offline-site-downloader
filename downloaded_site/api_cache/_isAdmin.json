@@ -1,0 +1,7 @@
+{
+  "item": {
+    "type": "bool",
+    "name": "_isAdmin",
+    "internalType": "bool"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "item": {
+    "internalType": "contract IMetadataRenderer",
+    "name": "newRenderer",
+    "type": "address"
+  }
+}

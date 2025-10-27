@@ -1,0 +1,7 @@
+{
+  "item": {
+    "internalType": "bytes32",
+    "name": "_l2DefaultAccountBytecodeHash",
+    "type": "bytes32"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "item": {
+    "components": [
+      {
+        "internalType": "uint256[]",
+        "name": "recursiveAggregationInput",
+        "type": "uint256[]"
+      },
+      {
+        "internalType": "uint256[]",
+        "name": "serializedProof",
+        "type": "uint256[]"
+      }
+    ],
+    "internalType": "struct IExecutor.ProofInput",
+    "name": "_proof",
+    "type": "tuple"
+  }
+}

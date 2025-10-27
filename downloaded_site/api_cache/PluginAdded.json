@@ -1,0 +1,21 @@
+{
+  "item": {
+    "anonymous": false,
+    "inputs": [
+      {
+        "indexed": true,
+        "internalType": "bytes4",
+        "name": "functionSelector",
+        "type": "bytes4"
+      },
+      {
+        "indexed": true,
+        "internalType": "address",
+        "name": "pluginAddress",
+        "type": "address"
+      }
+    ],
+    "name": "PluginAdded",
+    "type": "event"
+  }
+}

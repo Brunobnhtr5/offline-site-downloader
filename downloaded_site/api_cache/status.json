@@ -1,0 +1,7 @@
+{
+  "item": {
+    "internalType": "enum IOffers.Status",
+    "name": "status",
+    "type": "uint8"
+  }
+}

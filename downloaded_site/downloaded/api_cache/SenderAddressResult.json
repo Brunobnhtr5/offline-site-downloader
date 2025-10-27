@@ -1,0 +1,13 @@
+{
+  "item": {
+    "inputs": [
+      {
+        "internalType": "address",
+        "name": "sender",
+        "type": "address"
+      }
+    ],
+    "name": "SenderAddressResult",
+    "type": "error"
+  }
+}

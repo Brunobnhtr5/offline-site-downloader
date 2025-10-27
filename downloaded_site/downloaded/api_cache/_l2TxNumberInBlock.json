@@ -1,0 +1,7 @@
+{
+  "item": {
+    "internalType": "uint16",
+    "name": "_l2TxNumberInBlock",
+    "type": "uint16"
+  }
+}

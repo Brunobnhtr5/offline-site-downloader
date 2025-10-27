@@ -1,0 +1,13 @@
+{
+  "item": {
+    "inputs": [
+      {
+        "internalType": "bytes32",
+        "name": "role",
+        "type": "bytes32"
+      }
+    ],
+    "name": "Access_MissingRoleOrAdmin",
+    "type": "error"
+  }
+}

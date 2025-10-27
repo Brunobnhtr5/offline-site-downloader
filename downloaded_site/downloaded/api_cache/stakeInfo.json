@@ -1,0 +1,19 @@
+{
+  "item": {
+    "components": [
+      {
+        "internalType": "uint256",
+        "name": "stake",
+        "type": "uint256"
+      },
+      {
+        "internalType": "uint256",
+        "name": "unstakeDelaySec",
+        "type": "uint256"
+      }
+    ],
+    "internalType": "struct IStakeManager.StakeInfo",
+    "name": "stakeInfo",
+    "type": "tuple"
+  }
+}

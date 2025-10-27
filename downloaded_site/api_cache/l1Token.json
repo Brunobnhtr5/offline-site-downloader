@@ -1,0 +1,8 @@
+{
+  "item": {
+    "indexed": true,
+    "internalType": "address",
+    "name": "l1Token",
+    "type": "address"
+  }
+}

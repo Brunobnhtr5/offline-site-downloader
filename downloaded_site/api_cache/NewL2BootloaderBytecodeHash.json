@@ -1,0 +1,21 @@
+{
+  "item": {
+    "anonymous": false,
+    "inputs": [
+      {
+        "indexed": true,
+        "internalType": "bytes32",
+        "name": "previousBytecodeHash",
+        "type": "bytes32"
+      },
+      {
+        "indexed": true,
+        "internalType": "bytes32",
+        "name": "newBytecodeHash",
+        "type": "bytes32"
+      }
+    ],
+    "name": "NewL2BootloaderBytecodeHash",
+    "type": "event"
+  }
+}

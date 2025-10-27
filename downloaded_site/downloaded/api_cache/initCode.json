@@ -1,0 +1,7 @@
+{
+  "item": {
+    "type": "bytes",
+    "name": "initCode",
+    "internalType": "bytes"
+  }
+}

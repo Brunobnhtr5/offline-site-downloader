@@ -1,0 +1,20 @@
+{
+  "item": {
+    "type": "function",
+    "name": "setAdmin",
+    "inputs": [
+      {
+        "type": "address",
+        "name": "_account",
+        "internalType": "address"
+      },
+      {
+        "type": "bool",
+        "name": "_isAdmin",
+        "internalType": "bool"
+      }
+    ],
+    "outputs": [],
+    "stateMutability": "nonpayable"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "item": {
+    "components": [
+      {
+        "internalType": "address",
+        "name": "to",
+        "type": "address"
+      },
+      {
+        "internalType": "address",
+        "name": "primarySaleRecipient",
+        "type": "address"
+      },
+      {
+        "internalType": "uint256",
+        "name": "quantity",
+        "type": "uint256"
+      },
+      {
+        "internalType": "uint256",
+        "name": "price",
+        "type": "uint256"
+      },
+      {
+        "internalType": "address",
+        "name": "currency",
+        "type": "address"
+      },
+      {
+        "internalType": "uint128",
+        "name": "validityStartTimestamp",
+        "type": "uint128"
+      },
+      {
+        "internalType": "uint128",
+        "name": "validityEndTimestamp",
+        "type": "uint128"
+      },
+      {
+        "internalType": "bytes32",
+        "name": "uid",
+        "type": "bytes32"
+      }
+    ],
+    "internalType": "struct ITokenERC20.MintRequest",
+    "name": "_req",
+    "type": "tuple"
+  }
+}

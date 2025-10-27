@@ -1,0 +1,25 @@
+{
+  "item": {
+    "type": "function",
+    "name": "executeBatch",
+    "inputs": [
+      {
+        "type": "address[]",
+        "name": "_target",
+        "internalType": "address[]"
+      },
+      {
+        "type": "uint256[]",
+        "name": "_value",
+        "internalType": "uint256[]"
+      },
+      {
+        "type": "bytes[]",
+        "name": "_calldata",
+        "internalType": "bytes[]"
+      }
+    ],
+    "outputs": [],
+    "stateMutability": "nonpayable"
+  }
+}

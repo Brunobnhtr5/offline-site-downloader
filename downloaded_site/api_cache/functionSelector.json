@@ -1,0 +1,7 @@
+{
+  "item": {
+    "internalType": "bytes4",
+    "name": "functionSelector",
+    "type": "bytes4"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "item": {
+    "anonymous": false,
+    "inputs": [
+      {
+        "indexed": true,
+        "internalType": "address",
+        "name": "accountAddress",
+        "type": "address"
+      },
+      {
+        "indexed": false,
+        "internalType": "enum IContractDeployer.AccountNonceOrdering",
+        "name": "nonceOrdering",
+        "type": "uint8"
+      }
+    ],
+    "name": "AccountNonceOrderingUpdated",
+    "type": "event"
+  }
+}

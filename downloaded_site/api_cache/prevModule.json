@@ -1,0 +1,7 @@
+{
+  "item": {
+    "internalType": "address",
+    "name": "prevModule",
+    "type": "address"
+  }
+}

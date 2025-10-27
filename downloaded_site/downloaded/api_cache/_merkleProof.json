@@ -1,0 +1,7 @@
+{
+  "item": {
+    "internalType": "bytes32[]",
+    "name": "_merkleProof",
+    "type": "bytes32[]"
+  }
+}

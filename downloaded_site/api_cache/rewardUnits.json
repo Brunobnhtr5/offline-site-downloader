@@ -1,0 +1,29 @@
+{
+  "item": {
+    "components": [
+      {
+        "internalType": "address",
+        "name": "assetContract",
+        "type": "address"
+      },
+      {
+        "internalType": "enum ITokenBundle.TokenType",
+        "name": "tokenType",
+        "type": "uint8"
+      },
+      {
+        "internalType": "uint256",
+        "name": "tokenId",
+        "type": "uint256"
+      },
+      {
+        "internalType": "uint256",
+        "name": "totalAmount",
+        "type": "uint256"
+      }
+    ],
+    "internalType": "struct ITokenBundle.Token[]",
+    "name": "rewardUnits",
+    "type": "tuple[]"
+  }
+}

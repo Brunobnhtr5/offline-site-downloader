@@ -1,0 +1,7 @@
+{
+  "item": {
+    "internalType": "uint256",
+    "name": "_l2TxGasPerPubdataByte",
+    "type": "uint256"
+  }
+}

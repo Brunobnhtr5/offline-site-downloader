@@ -1,0 +1,7 @@
+{
+  "item": {
+    "internalType": "enum ITokenBundle.TokenType",
+    "name": "tokenType",
+    "type": "uint8"
+  }
+}

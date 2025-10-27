@@ -1,0 +1,46 @@
+{
+  "item": {
+    "inputs": [
+      {
+        "internalType": "bytes32",
+        "name": "_l2TxHash",
+        "type": "bytes32"
+      },
+      {
+        "internalType": "uint256",
+        "name": "_l2BlockNumber",
+        "type": "uint256"
+      },
+      {
+        "internalType": "uint256",
+        "name": "_l2MessageIndex",
+        "type": "uint256"
+      },
+      {
+        "internalType": "uint16",
+        "name": "_l2TxNumberInBlock",
+        "type": "uint16"
+      },
+      {
+        "internalType": "bytes32[]",
+        "name": "_merkleProof",
+        "type": "bytes32[]"
+      },
+      {
+        "internalType": "enum TxStatus",
+        "name": "_status",
+        "type": "uint8"
+      }
+    ],
+    "name": "proveL1ToL2TransactionStatus",
+    "outputs": [
+      {
+        "internalType": "bool",
+        "name": "",
+        "type": "bool"
+      }
+    ],
+    "stateMutability": "view",
+    "type": "function"
+  }
+}

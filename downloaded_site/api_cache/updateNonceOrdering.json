@@ -1,0 +1,15 @@
+{
+  "item": {
+    "inputs": [
+      {
+        "internalType": "enum IContractDeployer.AccountNonceOrdering",
+        "name": "_nonceOrdering",
+        "type": "uint8"
+      }
+    ],
+    "name": "updateNonceOrdering",
+    "outputs": [],
+    "stateMutability": "nonpayable",
+    "type": "function"
+  }
+}

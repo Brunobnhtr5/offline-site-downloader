@@ -1,0 +1,25 @@
+{
+  "item": {
+    "inputs": [
+      {
+        "internalType": "address",
+        "name": "_l1Token",
+        "type": "address"
+      },
+      {
+        "internalType": "bool",
+        "name": "_depositLimitation",
+        "type": "bool"
+      },
+      {
+        "internalType": "uint256",
+        "name": "_depositCap",
+        "type": "uint256"
+      }
+    ],
+    "name": "setDepositLimit",
+    "outputs": [],
+    "stateMutability": "nonpayable",
+    "type": "function"
+  }
+}

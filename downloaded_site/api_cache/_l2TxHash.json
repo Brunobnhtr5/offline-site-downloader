@@ -1,0 +1,7 @@
+{
+  "item": {
+    "internalType": "bytes32",
+    "name": "_l2TxHash",
+    "type": "bytes32"
+  }
+}

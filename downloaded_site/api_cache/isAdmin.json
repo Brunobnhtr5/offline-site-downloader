@@ -1,0 +1,21 @@
+{
+  "item": {
+    "type": "function",
+    "name": "isAdmin",
+    "inputs": [
+      {
+        "type": "address",
+        "name": "_account",
+        "internalType": "address"
+      }
+    ],
+    "outputs": [
+      {
+        "type": "bool",
+        "name": "",
+        "internalType": "bool"
+      }
+    ],
+    "stateMutability": "view"
+  }
+}

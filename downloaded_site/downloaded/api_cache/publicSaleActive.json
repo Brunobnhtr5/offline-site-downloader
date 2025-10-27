@@ -1,0 +1,7 @@
+{
+  "item": {
+    "internalType": "bool",
+    "name": "publicSaleActive",
+    "type": "bool"
+  }
+}

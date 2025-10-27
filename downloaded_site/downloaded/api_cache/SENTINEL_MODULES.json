@@ -1,0 +1,16 @@
+{
+  "item": {
+    "constant": true,
+    "inputs": [],
+    "name": "SENTINEL_MODULES",
+    "outputs": [
+      {
+        "name": "",
+        "type": "address"
+      }
+    ],
+    "payable": false,
+    "stateMutability": "view",
+    "type": "function"
+  }
+}

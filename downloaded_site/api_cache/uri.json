@@ -1,0 +1,7 @@
+{
+  "item": {
+    "internalType": "string",
+    "name": "uri",
+    "type": "string"
+  }
+}

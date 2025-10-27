@@ -1,0 +1,20 @@
+{
+  "item": {
+    "type": "function",
+    "name": "withdrawDepositTo",
+    "inputs": [
+      {
+        "type": "address",
+        "name": "withdrawAddress",
+        "internalType": "address payable"
+      },
+      {
+        "type": "uint256",
+        "name": "amount",
+        "internalType": "uint256"
+      }
+    ],
+    "outputs": [],
+    "stateMutability": "nonpayable"
+  }
+}

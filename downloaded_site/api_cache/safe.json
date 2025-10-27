@@ -1,0 +1,7 @@
+{
+  "item": {
+    "internalType": "contract Safe",
+    "name": "safe",
+    "type": "address"
+  }
+}

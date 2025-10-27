@@ -1,0 +1,45 @@
+{
+  "item": {
+    "inputs": [
+      {
+        "internalType": "uint104",
+        "name": "publicSalePrice",
+        "type": "uint104"
+      },
+      {
+        "internalType": "uint32",
+        "name": "maxSalePurchasePerAddress",
+        "type": "uint32"
+      },
+      {
+        "internalType": "uint64",
+        "name": "publicSaleStart",
+        "type": "uint64"
+      },
+      {
+        "internalType": "uint64",
+        "name": "publicSaleEnd",
+        "type": "uint64"
+      },
+      {
+        "internalType": "uint64",
+        "name": "presaleStart",
+        "type": "uint64"
+      },
+      {
+        "internalType": "uint64",
+        "name": "presaleEnd",
+        "type": "uint64"
+      },
+      {
+        "internalType": "bytes32",
+        "name": "presaleMerkleRoot",
+        "type": "bytes32"
+      }
+    ],
+    "name": "setSaleConfiguration",
+    "outputs": [],
+    "stateMutability": "nonpayable",
+    "type": "function"
+  }
+}

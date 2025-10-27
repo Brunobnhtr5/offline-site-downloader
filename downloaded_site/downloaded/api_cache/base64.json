@@ -1,0 +1,8 @@
+{
+  "item": {
+    "prefix": "m",
+    "name": "base64",
+    "alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/",
+    "bitsPerChar": 6
+  }
+}

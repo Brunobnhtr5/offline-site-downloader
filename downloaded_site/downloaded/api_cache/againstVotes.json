@@ -1,0 +1,7 @@
+{
+  "item": {
+    "internalType": "uint256",
+    "name": "againstVotes",
+    "type": "uint256"
+  }
+}

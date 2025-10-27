@@ -1,0 +1,16 @@
+{
+  "item": {
+    "url": "https://kprverse.com/",
+    "out_dir": "downloaded_site\\downloaded",
+    "max_depth": 10,
+    "skip_existing": true,
+    "force": false,
+    "anti_detection": true,
+    "max_file_size_mb": 200.0,
+    "max_video_size_mb": 500.0,
+    "max_image_size_mb": 50.0,
+    "dynamic_timeout": true,
+    "parallel_large_files": true,
+    "large_file_threshold_mb": 10.0
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "story": {
+    "id": 837894,
+    "name": "Legal",
+    "slug": "legal",
+    "content": {
+      "component": "page",
+      "title": "Legal",
+      "body": "Página Legal - Conteúdo offline",
+      "description": "Esta é a página legal do site offline"
+    },
+    "created_at": "2023-01-01T00:00:00.000Z",
+    "published_at": "2023-01-01T00:00:00.000Z",
+    "full_slug": "legal",
+    "is_startpage": false
+  },
+  "cv": 1234567890,
+  "rels": [],
+  "links": []
+}

@@ -1,0 +1,19 @@
+{
+  "item": {
+    "components": [
+      {
+        "internalType": "bytes32[]",
+        "name": "proof",
+        "type": "bytes32[]"
+      },
+      {
+        "internalType": "uint256",
+        "name": "maxQuantityInAllowlist",
+        "type": "uint256"
+      }
+    ],
+    "internalType": "struct IDropSinglePhase1155_V1.AllowlistProof",
+    "name": "allowlistProof",
+    "type": "tuple"
+  }
+}

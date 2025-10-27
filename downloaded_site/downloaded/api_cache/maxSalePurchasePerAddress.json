@@ -1,0 +1,7 @@
+{
+  "item": {
+    "internalType": "uint32",
+    "name": "maxSalePurchasePerAddress",
+    "type": "uint32"
+  }
+}

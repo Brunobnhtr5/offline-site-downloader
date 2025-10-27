@@ -1,0 +1,7 @@
+{
+  "item": {
+    "title": "Wrong Network",
+    "subtitle": "Your wallet is not connected to the required network",
+    "failedToSwitch": "Failed to switch network"
+  }
+}

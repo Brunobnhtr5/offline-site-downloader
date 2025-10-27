@@ -1,0 +1,20 @@
+{
+  "story": {
+    "id": 701377,
+    "name": "Kpr Brand Book Introduction",
+    "slug": "kpr-brand-book-introduction",
+    "content": {
+      "component": "page",
+      "title": "Kpr Brand Book Introduction",
+      "body": "Conteúdo da página kpr-brand-book-introduction extraído de index.html",
+      "source_file": "journal\\the-path-to-haven\\index.html"
+    },
+    "created_at": "2023-01-01T00:00:00.000Z",
+    "published_at": "2023-01-01T00:00:00.000Z",
+    "full_slug": "kpr-brand-book-introduction",
+    "is_startpage": false
+  },
+  "cv": 1234567890,
+  "rels": [],
+  "links": []
+}

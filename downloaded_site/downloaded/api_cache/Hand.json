@@ -1,0 +1,55 @@
+{
+  "item": {
+    "name": "Hand",
+    "values": [
+      {
+        "name": "Point",
+        "count": 677
+      },
+      {
+        "name": "Horns",
+        "count": 298
+      },
+      {
+        "name": "Thumbs Up",
+        "count": 242
+      },
+      {
+        "name": "Peace",
+        "count": 224
+      },
+      {
+        "name": "OK",
+        "count": 216
+      },
+      {
+        "name": "Powerfist",
+        "count": 205
+      },
+      {
+        "name": "Feeling Lucky?",
+        "count": 192
+      },
+      {
+        "name": "Look Up",
+        "count": 121
+      },
+      {
+        "name": "Who Me?",
+        "count": 107
+      },
+      {
+        "name": "Molten Powerfist",
+        "count": 103
+      },
+      {
+        "name": "Revenant Powerfist",
+        "count": 91
+      },
+      {
+        "name": "24K Charging Fist",
+        "count": 20
+      }
+    ]
+  }
+}

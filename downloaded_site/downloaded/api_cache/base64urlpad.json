@@ -1,0 +1,8 @@
+{
+  "item": {
+    "prefix": "U",
+    "name": "base64urlpad",
+    "alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_=",
+    "bitsPerChar": 6
+  }
+}

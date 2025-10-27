@@ -1,0 +1,49 @@
+{
+  "item": {
+    "components": [
+      {
+        "internalType": "uint64",
+        "name": "blockNumber",
+        "type": "uint64"
+      },
+      {
+        "internalType": "bytes32",
+        "name": "blockHash",
+        "type": "bytes32"
+      },
+      {
+        "internalType": "uint64",
+        "name": "indexRepeatedStorageChanges",
+        "type": "uint64"
+      },
+      {
+        "internalType": "uint256",
+        "name": "numberOfLayer1Txs",
+        "type": "uint256"
+      },
+      {
+        "internalType": "bytes32",
+        "name": "priorityOperationsHash",
+        "type": "bytes32"
+      },
+      {
+        "internalType": "bytes32",
+        "name": "l2LogsTreeRoot",
+        "type": "bytes32"
+      },
+      {
+        "internalType": "uint256",
+        "name": "timestamp",
+        "type": "uint256"
+      },
+      {
+        "internalType": "bytes32",
+        "name": "commitment",
+        "type": "bytes32"
+      }
+    ],
+    "internalType": "struct IExecutor.StoredBlockInfo[]",
+    "name": "_committedBlocks",
+    "type": "tuple[]"
+  }
+}

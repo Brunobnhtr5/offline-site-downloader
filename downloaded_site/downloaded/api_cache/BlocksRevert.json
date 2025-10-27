@@ -1,0 +1,27 @@
+{
+  "item": {
+    "anonymous": false,
+    "inputs": [
+      {
+        "indexed": false,
+        "internalType": "uint256",
+        "name": "totalBlocksCommitted",
+        "type": "uint256"
+      },
+      {
+        "indexed": false,
+        "internalType": "uint256",
+        "name": "totalBlocksVerified",
+        "type": "uint256"
+      },
+      {
+        "indexed": false,
+        "internalType": "uint256",
+        "name": "totalBlocksExecuted",
+        "type": "uint256"
+      }
+    ],
+    "name": "BlocksRevert",
+    "type": "event"
+  }
+}

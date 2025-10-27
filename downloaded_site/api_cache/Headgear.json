@@ -1,0 +1,143 @@
+{
+  "item": {
+    "name": "Headgear",
+    "values": [
+      {
+        "name": "HUD",
+        "count": 700
+      },
+      {
+        "name": "Bucket Hat",
+        "count": 381
+      },
+      {
+        "name": "Aviator Cap",
+        "count": 258
+      },
+      {
+        "name": "Franchise Fan Club",
+        "count": 241
+      },
+      {
+        "name": "Narwhal Ushanka",
+        "count": 217
+      },
+      {
+        "name": "Horned Coronet",
+        "count": 198
+      },
+      {
+        "name": "BOON Beanie",
+        "count": 189
+      },
+      {
+        "name": "Pamp Ushanka",
+        "count": 173
+      },
+      {
+        "name": "Winged Guard",
+        "count": 140
+      },
+      {
+        "name": "Cyber Comm",
+        "count": 131
+      },
+      {
+        "name": "D3rby Boi",
+        "count": 118
+      },
+      {
+        "name": "Carbide Mask",
+        "count": 108
+      },
+      {
+        "name": "Trapper Cap",
+        "count": 104
+      },
+      {
+        "name": "Assault Mask",
+        "count": 102
+      },
+      {
+        "name": "Big Bad",
+        "count": 97
+      },
+      {
+        "name": "Oni Horns",
+        "count": 83
+      },
+      {
+        "name": "Telemech Mask",
+        "count": 76
+      },
+      {
+        "name": "Nano Headset",
+        "count": 74
+      },
+      {
+        "name": "OwO Spirit Ears",
+        "count": 68
+      },
+      {
+        "name": "Ventilator",
+        "count": 63
+      },
+      {
+        "name": "Astral Spectral Horns",
+        "count": 51
+      },
+      {
+        "name": "Defiled Spectral Horns",
+        "count": 49
+      },
+      {
+        "name": "Kinetic Goggles",
+        "count": 48
+      },
+      {
+        "name": "Sentry",
+        "count": 48
+      },
+      {
+        "name": "Kromatik Irondog",
+        "count": 44
+      },
+      {
+        "name": "Revenant Irondog",
+        "count": 42
+      },
+      {
+        "name": "Defiled Irondog",
+        "count": 41
+      },
+      {
+        "name": "Kromatik Faceless",
+        "count": 37
+      },
+      {
+        "name": "Revenant Faceless",
+        "count": 31
+      },
+      {
+        "name": "VR Headset",
+        "count": 25
+      },
+      {
+        "name": "Defiled Faceless",
+        "count": 24
+      },
+      {
+        "name": "24K Faceless",
+        "count": 23
+      },
+      {
+        "name": "Proof of Pamp",
+        "count": 20
+      },
+      {
+        "name": "24k Braided Hairband",
+        "count": 15
+      }
+    ]
+  }
+}

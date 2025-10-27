@@ -1,0 +1,20 @@
+{
+  "item": {
+    "inputs": [
+      {
+        "internalType": "bytes32",
+        "name": "_proposalHash",
+        "type": "bytes32"
+      },
+      {
+        "internalType": "uint40",
+        "name": "_proposalId",
+        "type": "uint40"
+      }
+    ],
+    "name": "proposeShadowUpgrade",
+    "outputs": [],
+    "stateMutability": "nonpayable",
+    "type": "function"
+  }
+}

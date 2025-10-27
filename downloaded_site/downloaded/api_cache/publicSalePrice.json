@@ -1,0 +1,7 @@
+{
+  "item": {
+    "internalType": "uint104",
+    "name": "publicSalePrice",
+    "type": "uint104"
+  }
+}

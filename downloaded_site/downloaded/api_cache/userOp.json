@@ -1,0 +1,64 @@
+{
+  "item": {
+    "type": "tuple",
+    "name": "userOp",
+    "components": [
+      {
+        "type": "address",
+        "name": "sender",
+        "internalType": "address"
+      },
+      {
+        "type": "uint256",
+        "name": "nonce",
+        "internalType": "uint256"
+      },
+      {
+        "type": "bytes",
+        "name": "initCode",
+        "internalType": "bytes"
+      },
+      {
+        "type": "bytes",
+        "name": "callData",
+        "internalType": "bytes"
+      },
+      {
+        "type": "uint256",
+        "name": "callGasLimit",
+        "internalType": "uint256"
+      },
+      {
+        "type": "uint256",
+        "name": "verificationGasLimit",
+        "internalType": "uint256"
+      },
+      {
+        "type": "uint256",
+        "name": "preVerificationGas",
+        "internalType": "uint256"
+      },
+      {
+        "type": "uint256",
+        "name": "maxFeePerGas",
+        "internalType": "uint256"
+      },
+      {
+        "type": "uint256",
+        "name": "maxPriorityFeePerGas",
+        "internalType": "uint256"
+      },
+      {
+        "type": "bytes",
+        "name": "paymasterAndData",
+        "internalType": "bytes"
+      },
+      {
+        "type": "bytes",
+        "name": "signature",
+        "internalType": "bytes"
+      }
+    ],
+    "internalType": "struct UserOperation"
+  }
+}

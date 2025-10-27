@@ -1,0 +1,7 @@
+{
+  "item": {
+    "type": "bytes4",
+    "name": "interfaceId",
+    "internalType": "bytes4"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "item": {
+    "internalType": "string",
+    "name": "_contractURI",
+    "type": "string"
+  }
+}

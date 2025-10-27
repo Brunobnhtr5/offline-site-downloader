@@ -1,0 +1,29 @@
+{
+  "item": {
+    "components": [
+      {
+        "internalType": "address",
+        "name": "facet",
+        "type": "address"
+      },
+      {
+        "internalType": "enum Diamond.Action",
+        "name": "action",
+        "type": "uint8"
+      },
+      {
+        "internalType": "bool",
+        "name": "isFreezable",
+        "type": "bool"
+      },
+      {
+        "internalType": "bytes4[]",
+        "name": "selectors",
+        "type": "bytes4[]"
+      }
+    ],
+    "internalType": "struct Diamond.FacetCut[]",
+    "name": "facetCuts",
+    "type": "tuple[]"
+  }
+}

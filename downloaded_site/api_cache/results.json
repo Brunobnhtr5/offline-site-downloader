@@ -1,0 +1,7 @@
+{
+  "item": {
+    "type": "bytes[]",
+    "name": "results",
+    "internalType": "bytes[]"
+  }
+}

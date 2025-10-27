@@ -1,0 +1,7 @@
+{
+  "item": {
+    "internalType": "address",
+    "name": "assetContract",
+    "type": "address"
+  }
+}

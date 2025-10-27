@@ -1,0 +1,7 @@
+{
+  "item": {
+    "internalType": "bytes32",
+    "name": "uid",
+    "type": "bytes32"
+  }
+}

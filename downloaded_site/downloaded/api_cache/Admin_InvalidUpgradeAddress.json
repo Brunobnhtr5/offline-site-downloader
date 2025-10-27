@@ -1,0 +1,13 @@
+{
+  "item": {
+    "inputs": [
+      {
+        "internalType": "address",
+        "name": "proposedAddress",
+        "type": "address"
+      }
+    ],
+    "name": "Admin_InvalidUpgradeAddress",
+    "type": "error"
+  }
+}

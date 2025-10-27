@@ -1,0 +1,19 @@
+{
+  "item": {
+    "components": [
+      {
+        "internalType": "uint256",
+        "name": "startIdInclusive",
+        "type": "uint256"
+      },
+      {
+        "internalType": "uint256",
+        "name": "endIdNonInclusive",
+        "type": "uint256"
+      }
+    ],
+    "internalType": "struct LazyMintWithTier_V1.TokenRange[]",
+    "name": "ranges",
+    "type": "tuple[]"
+  }
+}

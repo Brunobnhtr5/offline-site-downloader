@@ -1,0 +1,15 @@
+{
+  "item": {
+    "inputs": [
+      {
+        "internalType": "enum IContractDeployer.AccountAbstractionVersion",
+        "name": "_version",
+        "type": "uint8"
+      }
+    ],
+    "name": "updateAccountVersion",
+    "outputs": [],
+    "stateMutability": "nonpayable",
+    "type": "function"
+  }
+}

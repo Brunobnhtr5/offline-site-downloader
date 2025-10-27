@@ -1,0 +1,19 @@
+{
+  "item": {
+    "components": [
+      {
+        "internalType": "enum IContractDeployer.AccountAbstractionVersion",
+        "name": "supportedAAVersion",
+        "type": "uint8"
+      },
+      {
+        "internalType": "enum IContractDeployer.AccountNonceOrdering",
+        "name": "nonceOrdering",
+        "type": "uint8"
+      }
+    ],
+    "internalType": "struct IContractDeployer.AccountInfo",
+    "name": "info",
+    "type": "tuple"
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "item": {
+    "components": [
+      {
+        "internalType": "uint64",
+        "name": "blockNumber",
+        "type": "uint64"
+      },
+      {
+        "internalType": "uint64",
+        "name": "timestamp",
+        "type": "uint64"
+      },
+      {
+        "internalType": "uint64",
+        "name": "indexRepeatedStorageChanges",
+        "type": "uint64"
+      },
+      {
+        "internalType": "bytes32",
+        "name": "newStateRoot",
+        "type": "bytes32"
+      },
+      {
+        "internalType": "uint256",
+        "name": "numberOfLayer1Txs",
+        "type": "uint256"
+      },
+      {
+        "internalType": "bytes32",
+        "name": "l2LogsTreeRoot",
+        "type": "bytes32"
+      },
+      {
+        "internalType": "bytes32",
+        "name": "priorityOperationsHash",
+        "type": "bytes32"
+      },
+      {
+        "internalType": "bytes",
+        "name": "initialStorageChanges",
+        "type": "bytes"
+      },
+      {
+        "internalType": "bytes",
+        "name": "repeatedStorageChanges",
+        "type": "bytes"
+      },
+      {
+        "internalType": "bytes",
+        "name": "l2Logs",
+        "type": "bytes"
+      },
+      {
+        "internalType": "bytes[]",
+        "name": "l2ArbitraryLengthMessages",
+        "type": "bytes[]"
+      },
+      {
+        "internalType": "bytes[]",
+        "name": "factoryDeps",
+        "type": "bytes[]"
+      }
+    ],
+    "internalType": "struct IExecutor.CommitBlockInfo[]",
+    "name": "_newBlocksData",
+    "type": "tuple[]"
+  }
+}

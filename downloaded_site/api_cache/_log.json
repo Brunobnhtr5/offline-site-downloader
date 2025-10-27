@@ -1,0 +1,39 @@
+{
+  "item": {
+    "components": [
+      {
+        "internalType": "uint8",
+        "name": "l2ShardId",
+        "type": "uint8"
+      },
+      {
+        "internalType": "bool",
+        "name": "isService",
+        "type": "bool"
+      },
+      {
+        "internalType": "uint16",
+        "name": "txNumberInBlock",
+        "type": "uint16"
+      },
+      {
+        "internalType": "address",
+        "name": "sender",
+        "type": "address"
+      },
+      {
+        "internalType": "bytes32",
+        "name": "key",
+        "type": "bytes32"
+      },
+      {
+        "internalType": "bytes32",
+        "name": "value",
+        "type": "bytes32"
+      }
+    ],
+    "internalType": "struct L2Log",
+    "name": "_log",
+    "type": "tuple"
+  }
+}

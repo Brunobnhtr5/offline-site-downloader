@@ -1,0 +1,21 @@
+{
+  "item": {
+    "type": "function",
+    "name": "isActiveSigner",
+    "inputs": [
+      {
+        "type": "address",
+        "name": "signer",
+        "internalType": "address"
+      }
+    ],
+    "outputs": [
+      {
+        "type": "bool",
+        "name": "",
+        "internalType": "bool"
+      }
+    ],
+    "stateMutability": "view"
+  }
+}

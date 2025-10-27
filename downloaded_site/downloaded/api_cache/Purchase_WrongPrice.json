@@ -1,0 +1,13 @@
+{
+  "item": {
+    "inputs": [
+      {
+        "internalType": "uint256",
+        "name": "correctPrice",
+        "type": "uint256"
+      }
+    ],
+    "name": "Purchase_WrongPrice",
+    "type": "error"
+  }
+}

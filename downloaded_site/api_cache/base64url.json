@@ -1,0 +1,8 @@
+{
+  "item": {
+    "prefix": "u",
+    "name": "base64url",
+    "alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_",
+    "bitsPerChar": 6
+  }
+}

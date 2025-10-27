@@ -1,0 +1,17 @@
+{
+  "item": {
+    "title": "Select Network",
+    "mainnets": "Mainnets",
+    "testnets": "Testnets",
+    "allNetworks": "All",
+    "addCustomNetwork": "Add Custom Network",
+    "inputPlaceholder": "Search Network or Chain ID",
+    "categoryLabel": {
+      "recentlyUsed": "Recently Used",
+      "popular": "Popular",
+      "others": "All Networks"
+    },
+    "loading": "Loading",
+    "failedToSwitch": "Failed to switch network"
+  }
+}

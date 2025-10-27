@@ -1,0 +1,46 @@
+{
+  "item": {
+    "inputs": [
+      {
+        "internalType": "uint256",
+        "name": "_conditionId",
+        "type": "uint256"
+      },
+      {
+        "internalType": "address",
+        "name": "_claimer",
+        "type": "address"
+      },
+      {
+        "internalType": "uint256",
+        "name": "_quantity",
+        "type": "uint256"
+      },
+      {
+        "internalType": "bytes32[]",
+        "name": "_proofs",
+        "type": "bytes32[]"
+      },
+      {
+        "internalType": "uint256",
+        "name": "_proofMaxQuantityPerTransaction",
+        "type": "uint256"
+      }
+    ],
+    "name": "verifyClaimMerkleProof",
+    "outputs": [
+      {
+        "internalType": "bool",
+        "name": "validMerkleProof",
+        "type": "bool"
+      },
+      {
+        "internalType": "uint256",
+        "name": "merkleProofIndex",
+        "type": "uint256"
+      }
+    ],
+    "stateMutability": "view",
+    "type": "function"
+  }
+}

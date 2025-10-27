@@ -1,0 +1,51 @@
+# Dependências para Offline Downloader
+# Bibliotecas básicas
+requests>=2.28.0
+urllib3>=1.26.0
+beautifulsoup4>=4.11.0
+lxml>=4.9.0
+html5lib>=1.1
+
+# Bibliotecas assíncronas
+aiohttp>=3.8.0
+aiofiles>=23.0.0
+
+# Processamento de dados
+pyyaml>=6.0
+toml>=0.10.0
+
+# Servidor web
+flask>=2.2.0
+fastapi>=0.95.0
+uvicorn>=0.20.0
+
+# Utilitários
+tqdm>=4.64.0
+colorama>=0.4.6
+click>=8.1.0
+
+# Processamento de imagens
+pillow>=9.5.0
+
+# Cache e storage
+redis>=4.5.0
+
+# Validação
+jsonschema>=4.17.0
+
+# Logging
+loguru>=0.7.0
+rich>=13.0.0
+
+# Network
+httpx>=0.24.0
+websockets>=11.0.0
+
+# Sistema
+psutil>=5.9.0
+watchdog>=3.0.0
+
+# Desenvolvimento
+pytest>=7.3.0
+black>=23.0.0
+flake8>=6.0.0

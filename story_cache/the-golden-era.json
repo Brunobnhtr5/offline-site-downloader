@@ -1,0 +1,20 @@
+{
+  "story": {
+    "id": 93933,
+    "name": "The Golden Era",
+    "slug": "the-golden-era",
+    "content": {
+      "component": "page",
+      "title": "The Golden Era",
+      "body": "Conteúdo da página the-golden-era extraído de index.html",
+      "source_file": "journal\\the-path-to-haven\\index.html"
+    },
+    "created_at": "2023-01-01T00:00:00.000Z",
+    "published_at": "2023-01-01T00:00:00.000Z",
+    "full_slug": "the-golden-era",
+    "is_startpage": false
+  },
+  "cv": 1234567890,
+  "rels": [],
+  "links": []
+}

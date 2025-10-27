@@ -1,0 +1,7 @@
+{
+  "item": {
+    "internalType": "bytes32",
+    "name": "l2LogsTreeRoot",
+    "type": "bytes32"
+  }
+}

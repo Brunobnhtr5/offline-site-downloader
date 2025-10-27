@@ -1,0 +1,76 @@
+# Byte-compiled / optimized Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+
+# Editor / OS
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+.DS_Store
+
+# Python packaging
+dist/
+build/
+*.egg-info/
+
+# Logs and reports
+*.log
+*.tmp
+*.bak
+
+# Node / Nuxt build artifacts
+node_modules/
+/.nuxt/
+
+# Downloaded site build artifacts and caches (large)
+downloaded_site/downloaded/_nuxt/
+downloaded_site/downloaded/_external/
+downloaded_site/downloaded/*.map
+downloaded_site/**/node_modules/
+
+# If you plan to use Git LFS instead of committing large assets, do NOT
+# ignore the assets here — instead use `git lfs track` for those patterns.
+# Byte-compiled / optimized
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+
+# Editor / OS
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+.DS_Store
+
+# Python packaging
+dist/
+build/
+*.egg-info/
+
+# Logs and reports
+*.log
+*.tmp
+*.bak
+
+# Downloaded site cache / large files (consider using Git LFS instead of committing these)
+downloaded_site/downloaded/_nuxt/
+downloaded_site/downloaded/_external/
+downloaded_site/downloaded/*.map
+downloaded_site/downloaded/*.log
+downloaded_site/**/node_modules/
+
+# If you will use Git LFS for fonts/images, do not ignore them here — track with LFS instead.

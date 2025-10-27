@@ -1,0 +1,8 @@
+{
+  "item": {
+    "indexed": false,
+    "internalType": "uint256",
+    "name": "newRoyaltyBps",
+    "type": "uint256"
+  }
+}

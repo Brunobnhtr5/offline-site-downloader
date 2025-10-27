@@ -1,0 +1,7 @@
+{
+  "item": {
+    "internalType": "enum Diamond.Action",
+    "name": "action",
+    "type": "uint8"
+  }
+}
